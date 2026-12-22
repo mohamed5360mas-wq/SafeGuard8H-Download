@@ -1,0 +1,34 @@
+name: Publish Public APK Release
+
+on:
+  push:
+    branches: [ "main" ]
+    paths:
+      - "SafeGuard8H-v*.apk"
+      - ".github/workflows/publish-release.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Publish APK to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v3.0.0
+          name: "حارس العفة v3.0.0 — بدون VPN (APK رسمي)"
+          body: |
+            أحدث نسخة رسمية موقّعة من تطبيق **حارس العفة** لأندرويد (1.5 ميجا فقط):
+            - **بدون VPN** (متوافق مع تطبيقات البنوك والدفع والألعاب).
+            - **يحجب المواقع الإباحية فقط** بدون حجب الإعلانات أو المواقع العادية.
+            - **مهلة تأجيل إجباري 8 ساعات فأكثر** (يمكنك زيادتها حتى 30 يومًا).
+            - **خصوصية كاملة:** بدون إعلانات، بدون حساب، بدون تتبع.
+
+            *(لو عندك نسخة تجريبية قديمة v2.0.x احذفها مرة واحدة فقط قبل تثبيت v3.0.0، وبعدها كل التحديثات القادمة تتثبت فوقها مباشرة).*
+          files: SafeGuard8H-v3.0.0.apk
