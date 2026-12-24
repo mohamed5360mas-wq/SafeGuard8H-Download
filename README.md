@@ -11,7 +11,7 @@
 
 ## ⬇️ تحميل التطبيق مباشرة (1.5 ميجا فقط)
 
-### **[اضغط هنا لتحميل أحدث نسخة (`SafeGuard8H-v3.1.0.apk`)](https://github.com/mohamed5360mas-wq/SafeGuard8H-Download/releases/latest)**
+### **[اضغط هنا لتحميل أحدث نسخة (`SafeGuard8H-v3.1.1.apk`)](https://github.com/mohamed5360mas-wq/SafeGuard8H-Download/releases/latest)**
 
 *(أو ادخل على صفحة [الإصدارات](https://github.com/mohamed5360mas-wq/SafeGuard8H-Download/releases) واضغط على ملف `.apk`)*
 

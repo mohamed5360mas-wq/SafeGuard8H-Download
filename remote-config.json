@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T02:15:00Z",
-  "latestVersionCode": 6,
-  "latestVersionName": "3.1.0",
+  "updatedAt": "2026-12-24T02:43:00Z",
+  "latestVersionCode": 7,
+  "latestVersionName": "3.1.1",
   "updateUrl": "https://github.com/mohamed5360mas-wq/SafeGuard8H-Download/releases/latest",
   "updateMessage": "تحديث جديد متاح — يثبّت فوق نسختك الحالية بدون مسح الإعدادات.",
   "announcementText": "",
@@ -47,7 +47,7 @@
   ],
   "features": {
     "dnsHealthMonitor": true,
-    "autoDnsApply": true,
+    "autoDnsApply": false,
     "blockKeywords": true,
     "lockSettings": true
   },
