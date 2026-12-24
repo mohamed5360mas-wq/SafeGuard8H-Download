@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-24T02:15:00Z",
+  "latestVersionCode": 6,
+  "latestVersionName": "3.1.0",
+  "updateUrl": "https://github.com/mohamed5360mas-wq/SafeGuard8H-Download/releases/latest",
+  "updateMessage": "تحديث جديد متاح — يثبّت فوق نسختك الحالية بدون مسح الإعدادات.",
+  "announcementText": "",
+  "minCooldownHours": 8,
+  "defaultDnsHostname": "family.cloudflare-dns.com",
+  "dnsServers": [
+    {
+      "id": "cloudflare_family",
+      "nameAr": "Cloudflare للعائلة (الأسرع والأكثر استقرارًا)",
+      "subtitleAr": "يحجب الإباحية والبرمجيات الضارة فقط — بدون حجب إعلانات",
+      "hostname": "family.cloudflare-dns.com",
+      "blocksAds": false
+    },
+    {
+      "id": "cleanbrowsing_adult",
+      "nameAr": "CleanBrowsing Adult (إباحي فقط)",
+      "subtitleAr": "مخصص لحجب الإباحية والبحث الآمن — بدون حجب إعلانات",
+      "hostname": "adult-filter-dns.cleanbrowsing.org",
+      "blocksAds": false
+    },
+    {
+      "id": "canadian_shield_family",
+      "nameAr": "Canadian Shield Family",
+      "subtitleAr": "يحجب الإباحية والمواقع الخبيثة فقط — بدون حجب إعلانات",
+      "hostname": "family.canadianshield.cira.ca",
+      "blocksAds": false
+    },
+    {
+      "id": "cleanbrowsing_family",
+      "nameAr": "CleanBrowsing Family (صارم)",
+      "subtitleAr": "يحجب الإباحية والبروكسي والمحتوى المختلط — بدون حجب إعلانات",
+      "hostname": "family-filter-dns.cleanbrowsing.org",
+      "blocksAds": false
+    },
+    {
+      "id": "adguard_family",
+      "nameAr": "AdGuard العائلي (اختياري)",
+      "subtitleAr": "تنبيه: يحجب الإباحية + الإعلانات (قد يعطّل بعض المواقع العادية)",
+      "hostname": "family.adguard-dns.com",
+      "blocksAds": true
+    }
+  ],
+  "features": {
+    "dnsHealthMonitor": true,
+    "autoDnsApply": true,
+    "blockKeywords": true,
+    "lockSettings": true
+  },
+  "extraBlockedDomains": [],
+  "extraBlockedKeywordsAr": [],
+  "extraBlockedKeywordsEn": [],
+  "shareText": "",
+  "firebaseStatsEndpoint": ""
+}
